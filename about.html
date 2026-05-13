@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <title>About - Mary Rueda</title>
+         <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Montserrat:wght@100;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="css/styles.css">
+
+      </head>
+        <body>
+
+            <!-- Navigation Bar -->
+            <div class="w3-bar bg-secondary w3-card-2"
+                style="position:fixed; top:0; width:100%; z-index: 1000;">
+
+                <a href="index.html" class="w3-bar-item nav-logo"
+                class="w3-bar-item w3-hide-small nav-logo"
+                style="text-decoration: none; padding: 14px 20px;">
+                 
+                    Mary Rueda
+                </a>
+
+    <div class="w3-right w3-hide-small">
+      <a href="index.html"     class="w3-bar-item w3-button w3-text-white hover-primary">Home</a>
+      <a href="portfolio.html" class="w3-bar-item w3-button w3-text-white hover-primary">Portfolio</a>
+      <a href="about.html"     class="w3-bar-item w3-button bg-primary">About</a>
+      <a href="contact.html"   class="w3-bar-item w3-button w3-text-white hover-primary">Contact</a>
+    </div>
+    <a href="javascript:void(0)"
+       class="w3-bar-item w3-button w3-right w3-hide-medium w3-hide-large text-primary"
+       onclick="toggleNav()" style="font-size:22px; padding:10px 16px;">
+      <i class="fa-solid fa-bars" id="menuIcon"></i>
+    </a>
+  </div>
+
+  <!-- Mobile Nav -->
+ <div id="mobileNav"
+       class="w3-bar-block bg-secondary w3-hide w3-hide-medium w3-hide-large w3-card-4"
+       style="position:fixed; top:52px; width:100%; z-index:999;">
+    <a href="index.html"     class="w3-bar-item w3-button w3-text-white hover-primary w3-padding-16" onclick="toggleNav()">Home</a>
+    <a href="portfolio.html" class="w3-bar-item w3-button w3-text-white hover-primary w3-padding-16" onclick="toggleNav()">Portfolio</a>
+    <a href="about.html"     class="w3-bar-item w3-button bg-primary w3-padding-16"                  onclick="toggleNav()">About</a>
+    <a href="contact.html"   class="w3-bar-item w3-button w3-text-white hover-primary w3-padding-16" onclick="toggleNav()">Contact</a>
+  </div>
+
+  <!-- Page Title -->
+  <div class="w3-container w3-center page-title">
+    <h2>About Me</h2>
+    <p class="text-secondary">Art & Design Student at New York City College of Technology</p>
+    <div class="page-divider"></div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="w3-container w3-padding-32" style="max-width:1100px; margin:0 auto;">
+    <div class="w3-row-padding">
+
+      <!-- LEFT — Education, Experience, Skills -->
+      <div class="w3-col m6">
+
+        <!-- Education -->
+        <div class="w3-card-4 w3-margin-bottom bg-secondary" style="padding: 24px;">
+          <h5 class="text-primary w3-border-bottom border-primary w3-padding-bottom"
+              style="font-family:'Montserrat',sans-serif;">
+            <i class="fa-solid fa-graduation-cap"></i> Education</h5>
+
+          <div style="border-left:3px solid #feabda; padding-left:12px; margin-bottom:16px;">
+            <p style="font-weight:700; margin:0; color:#FAF2EA;">New York City College of Technology</p>
+            <p class="w3-small w3-text-light-grey" style="margin:4px 0 0 0;">Communication Design — A.A.S</p>
+            <p class="w3-small text-primary" style="margin:4px 0 0 0; opacity:0.7;">2023 — Present</p>
+          </div>
+
+          <div style="border-left:3px solid #feabda; padding-left:12px;">
+            <p style="font-weight:700; margin:0; color:#FAF2EA;">New Utrecht High School</p>
+            <p class="w3-small w3-text-light-grey" style="margin:4px 0 0 0;">High School Diploma</p>
+            <p class="w3-small text-primary" style="margin:4px 0 0 0; opacity:0.7;">Graduated 2022</p>
+          </div>
+        </div>
+
+        <!-- Experience -->
+        <div class="w3-card-4 w3-margin-bottom bg-secondary" style="padding: 24px;">
+          <h5 class="text-primary w3-border-bottom border-primary w3-padding-bottom"
+              style="font-family:'Montserrat',sans-serif;">
+            <i class="fa-solid fa-briefcase"></i> Experience
+          </h5>
+
+          <div style="border-left:3px solid #feabda; padding-left:12px; margin-bottom:16px;">
+            <p style="font-weight:700; margin:0; color:#FAF2EA;">Cuccios Bakery</p>
+            <p class="w3-small w3-text-light-grey" style="margin:4px 0 0 0;">Manager</p>
+            <p class="w3-small text-primary" style="margin:4px 0 0 0; opacity:0.7;">2021 — Present</p>
+          </div>
+
+          <div style="border-left:3px solid #feabda; padding-left:12px;">
+            <p style="font-weight:700; margin:0; color:#FAF2EA;">Freelance</p>
+            <p class="w3-small w3-text-light-grey" style="margin:4px 0 0 0;">Graphic Designer & Photographer</p>
+            <p class="w3-small text-primary" style="margin:4px 0 0 0; opacity:0.7;">2023 — Present</p>
+          </div>
+        </div>
+
+        <!-- Skills -->
+        <div class="w3-card-4 w3-margin-bottom bg-secondary" style="padding: 24px;">
+          <h5 class="text-primary w3-border-bottom border-primary w3-padding-bottom"
+              style="font-family:'Montserrat',sans-serif;">
+            <i class="fa-solid fa-paintbrush"></i> Skills
+          </h5>
+
+          <!-- Skill tags -->
+          <div style="margin-top:16px; margin-bottom:16px;">
+            <span class="skill-tag">Photoshop</span>
+            <span class="skill-tag">Illustrator</span>
+            <span class="skill-tag">InDesign</span>
+            <span class="skill-tag">Photography</span>
+            <span class="skill-tag">Typography</span>
+            <span class="skill-tag">Web/UI Design</span>
+          </div>
+
+          <!-- Skill bars -->
+          <div style="margin-top:16px;">
+
+            <p class="skill-label">Adobe Photoshop</p>
+            <div class="skill-bar">
+              <div class="skill-fill" style="width:90%;"></div>
+            </div>
+
+            <p class="skill-label">Adobe Illustrator</p>
+            <div class="skill-bar">
+              <div class="skill-fill" style="width:85%;"></div>
+            </div>
+
+            <p class="skill-label">Adobe InDesign</p>
+            <div class="skill-bar">
+              <div class="skill-fill" style="width:80%;"></div>
+            </div>
+
+            <p class="skill-label">Photography</p>
+            <div class="skill-bar">
+              <div class="skill-fill" style="width:88%;"></div>
+            </div>
+
+            <p class="skill-label">Typography</p>
+            <div class="skill-bar">
+              <div class="skill-fill" style="width:75%;"></div>
+            </div>
+
+            <p class="skill-label">Web / UI Design</p>
+            <div class="skill-bar">
+              <div class="skill-fill" style="width:65%;"></div>
+            </div>
+
+          </div>
+        </div>
+
+      </div><!-- end left column -->
+
+      <!-- RIGHT — Photo, Bio -->
+      <div class="w3-col m6">
+
+        <!-- Photo -->
+        <div class="w3-card-4 w3-margin-bottom bg-secondary" style="overflow:hidden; border-radius:20px;">
+          <img src="assets/imageofmyself.jpg"
+               alt="Mary Rueda"
+               class="about-photo"
+               style="height:500px;">
+        </div>
+
+        <!-- Bio -->
+        <div class="w3-card-4 w3-margin-bottom bg-secondary" style="padding: 24px;"> 
+          <h5 class="text-primary" style="font-family:'Montserrat',sans-serif;">Hi, I'm Mary Rueda</h5>
+          <p class="w3-text-light-grey">I am a Communication Design student at City Tech with a passion for
+          visual storytelling, photography, and graphic design. My work explores
+          color, texture, and form to communicate ideas and emotions.</p>
+          <p class="w3-text-light-grey">When I'm not designing, you can find me watching movies, reading
+          books, or spending time with friends and family.</p>
+
+          <!-- Resume button -->
+          <a href="resume.html" target="_blank"
+             class="w3-button btn-primary w3-round-large w3-margin-top">
+            <i class="fa-solid fa-file"></i> View Resume
+          </a>
+        </div>
+
+      </div><!-- end right column -->
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-secondary w3-padding-32 w3-margin-top">
+    <div class="w3-row-padding w3-content" style="max-width:1100px; margin:0 auto;">
+
+      <div class="w3-col m4 w3-padding-16">
+        <h5 class="text-primary" style="font-family:'Montserrat',sans-serif;">Mary Rueda</h5>
+        <p class="w3-text-light-grey w3-small">Art & Design Student at City Tech</p>
+        <a href="mailto:mary52721@gmail.com" class="text-primary w3-small" style="text-decoration:none;">
+          <i class="fa-solid fa-envelope"></i> mary52721@gmail.com
+        </a>
+      </div>
+
+      <div class="w3-col m4 w3-padding-16">
+        <h6 class="text-primary" style="letter-spacing:2px; text-transform:uppercase; font-size:13px;">Quick Links</h6>
+        <div class="w3-bar-block">
+          <a href="index.html"     class="w3-bar-item w3-text-light-grey hover-text-primary w3-small" style="text-decoration:none; padding:4px 0;">Home</a>
+          <a href="portfolio.html" class="w3-bar-item w3-text-light-grey hover-text-primary w3-small" style="text-decoration:none; padding:4px 0;">Portfolio</a>
+          <a href="about.html"     class="w3-bar-item text-primary w3-small"                          style="text-decoration:none; padding:4px 0;">About</a>
+          <a href="contact.html"   class="w3-bar-item w3-text-light-grey hover-text-primary w3-small" style="text-decoration:none; padding:4px 0;">Contact</a>
+        </div>
+      </div>
+
+      <div class="w3-col m4 w3-padding-16">
+        <h6 class="text-primary" style="letter-spacing:2px; text-transform:uppercase; font-size:13px;">Find Me</h6>
+        <a href="https://www.instagram.com/88fivefive" target="_blank"
+           class="social-icon bg-secondary text-primary border-primary w3-border">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/mary-rueda-046287307" target="_blank"
+           class="social-icon bg-secondary text-primary border-primary w3-border">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+      </div>
+
+    </div>
+
+    <hr class="footer-divider">
+    <div class="w3-center w3-small">
+      <p class="w3-text-grey">&copy; <span id="year"></span> Mary Rueda. All rights reserved.</p>
+      <p class="text-primary w3-small" style="font-style:italic; opacity:0.6;">"Creativity takes courage." — Henri Matisse</p>
+      <button class="w3-button w3-round-large w3-small w3-margin-top text-primary"
+              style="border:1px solid rgba(254,171,218,0.4); background:transparent;"
+              onclick="scrollToTop()">↑ Back to Top</button>
+    </div>
+  </footer>
+
+  <button id="backToTop" onclick="scrollToTop()">↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>

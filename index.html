@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <title>Mary Rueda - Home</title>
+         <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Montserrat:wght@100;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="css/styles.css">
+
+      </head>
+        <body>
+
+            <!-- Navigation Bar -->
+            <div class="w3-bar bg-secondary w3-card-2"
+                style="position:fixed; top:0; width:100%; z-index: 1000;">
+
+                <a href="index.html" class="w3-bar-item nav-logo"
+                class="w3-bar-item w3-hide-small nav-logo"
+                style="text-decoration: none; padding: 14px 20px;">
+                 
+                    Mary Rueda
+                </a>
+
+            
+                 <div class="w3-right w3-hide-small">
+                    <a href="index.html" class="w3-bar-item w3-button bg-primary">Home</a>
+                    <a href="portfolio.html" class="w3-bar-item w3-button w3-text-white hover-primary">Portfolio</a>
+                    <a href="about.html" class="w3-bar-item w3-button w3-text-white hover-primary">About</a>
+                    <a href="contact.html" class="w3-bar-item w3-button w3-text-white hover-primary">Contact</a>
+                </div>
+
+<a href="javascript:void(0)"
+class="w3-bar-item w3-button w3-right w3-hide-medium w3-hide-large text-primary"
+onclick="toggleNav()"
+  style="font-size: 22px; padding: 10px 16px;">
+    <i class="fa-solid fa-bars" id="menuIcon" ></i>
+</a>
+</div>  
+
+<div id="mobileNav"
+     class="w3-bar-block bg-secondary w3-hide w3-hide-medium w3-hide-large w3-card-4"
+     style="position:fixed; top:52px; width:100%; z-index:999;">
+     <a href="index.html" class="w3-bar-item w3-button bg-primary w3-padding-16"onclick="toggleNav()">Home</a>
+     <a href="portfolio.html" class="w3-bar-item w3-button w3-text-white hover-primary w3-padding-16" onclick="toggleNav()">Portfolio</a>
+     <a href="about.html" class="w3-bar-item w3-button w3-text-white hover-primary text-primary" onclick="toggleNav()">About</a>
+     <a href="contact.html" class="w3-bar-item w3-button w3-text-white hover-primary text-primary" onclick="toggleNav()">Contact</a>
+</div>
+
+<div class="w3-display-container hero-slide">
+
+<div class="mySlides">
+    <img src="assets/flowerimghover.jpg" alt="flower photography"
+        style="width:100%; height:100vh; object-fit:cover; display:block;">
+        </div>
+<div class="mySlides w3-hide">
+    <img src="assets/statueimghover.jpg" alt="statue photography"
+        style="width:100%; height:100vh; object-fit:cover; display:block;">
+</div>
+<div class="mySlides w3-hide">
+    <img src="assets/posterimghover.jpg" alt="poster photography"
+        style="width:100%; height:100vh; object-fit:cover; display:block;">
+</div>
+<div class="mySlides w3-hide">
+    <img src="assets/iconimghover.jpg" alt="icon photography"
+        style="width:100%; height:100vh; object-fit:cover; display:block;">
+</div>
+
+<div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.52); z-index:1;"></div>
+
+<div class="w3-display-middle w3-center hero-content"
+    style="z-index: 2; width:90%; max-width:800px; padding: 20px;">
+    
+    <div class="hero-quote-mark">&#8220;</div>
+
+    <p class="hero-quote">"Design is thinking made visual."</p>
+
+    <div style="width: 48px; height: 2px; background: #feabda; margin:0 auto 14px auto; border-radius: 2px; opacity:0.8;"></div>
+    
+    <p class="hero-author"> - Saul Bass</p>
+
+    <a href="portfolio.html"
+    class="w3-button btn-primary w3-round-large w3-padding-large hero-btn"
+    style="font-size: 16px;">
+        View My Work
+    </a>
+</div>
+
+<div class="w3-display-bottommiddle w3-center w3-padding-16"
+    style="z-index:2;">
+    <span class="w3-badge slide-dot bg-primary"
+            onclick="currentSlide(1)"
+            style="cursor:pointer; margin:0 4px;"></span>
+      <span class="w3-badge slide-dot w3-white w3-opacity"
+            onclick="currentSlide(2)"
+            style="cursor:pointer; margin:0 4px;"></span>
+      <span class="w3-badge slide-dot w3-white w3-opacity"
+            onclick="currentSlide(3)"
+            style="cursor:pointer; margin:0 4px;"></span>
+      <span class="w3-badge slide-dot w3-white w3-opacity"
+            onclick="currentSlide(4)"
+            style="cursor:pointer; margin:0 4px;"></span>
+    </div>
+
+</div>
+
+<footer class ="bg-secondary w3-padding-32">
+    <div class="w3-row-padding w3-content" style="max-width: 1100px; margin:0 auto;">
+
+    <div class="w3-col m4 w3-padding-16">
+        <h5 class="text-primary"
+        style="font-family: 'Montserrat', sans-serif; letter-spacing:1px;">
+        Mary Rueda</h5>
+        <p class="w3-text-light-grey w3-small"> Art & Design Student at City Tech</p>
+        <a href="mailto:mary52721@gmail.com"
+        class="text-primary w3-small"
+        style="text-decoration:none;">
+        <i class="fa-solid fa-envelope"></i> mary52721@gmail.com
+    </a>
+    </div>
+
+    <div class="w3-col m4 w3-padding-16">
+  <h6 class="text-primary" 
+  style="letter-spacing:2px; text-transform:uppercase; font-size:13px;">
+    Quick Links
+  </h6>
+  <div class="w3-bar-block">
+        <a href="index.html"
+        class="w3-bar-item text-primary w3-small"
+        style="text-decoration:none; padding:4px 0;">Home</a>
+        <a href="portfolio.html"
+        class="w3-bar-item w3-text-light-grey hover-text-primary w3-small"
+        style="text-decoration:none; padding:4px 0;">Portfolio</a>
+        <a href="about.html"
+        class="w3-bar-item w3-text-light-grey hover-text-primary w3-small"
+        style="text-decoration:none; padding:4px 0;">About</a>
+        <a href="contact.html"
+        class="w3-bar-item w3-text-light-grey hover-text-primary w3-small"
+        style="text-decoration:none; padding:4px 0;">Contact</a>
+    </div>
+    </div>
+
+    <div class="w3-col m4 w3-padding-16">
+        <h6 class="text-primary"
+        style="letter-spacing:2px; text-transform:uppercase; font-size:13px;">
+        Find Me 
+        </h6>
+        <a href="https://www.instagram.com/88fivefive" target="_blank"
+        class="social-icon bg-secondary text-primary border-primary w3-border">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+    <a href="https://www.linkedin.com/in/mary-rueda-046287307" target="_blank"
+        class="social-icon bg-secondary text-primary border-primary w3-border">
+        <i class="fa-brands fa-linkedin-in"></i>
+    </a>
+    </div>
+
+    </div>
+
+    <hr class="footer-divider">
+    <div class="w3-center w3-small">
+        <p class="w3-text-grey">
+            &copy; <span id="year"></span> Mary Rueda. All rights reserved.</p>
+            <p class="text-primary w3-small" style="font-style:italic; opacity:0.6;">
+                "Creativity takes courage." - Henri Matisse
+            </p>
+            <button class="w3-button w3-round-large w3-small w3-margin-top text-primary"
+            style="border:1px solid rgba(254,171,218,0.4); background:transparent;"
+            onclick="scrollToTop()">
+                 ↑ Back to Top
+                 </button>
+    </div>
+
+    </footer>
+
+    <button id="backToTop" onclick="scrollToTop()">↑</button>
+    <script src="js/script.js"></script>
+    </body>
+    </html>
